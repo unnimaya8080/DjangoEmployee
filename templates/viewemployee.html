@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container w-75 p-5 border border-3 mt-5">
+<h1 class="text-danger text-center mb-3" >View books</h1>
+
+
+<!--TO DISPLAY IN THE FORM OF LISTS-->
+
+    <ol>
+        {% for i in employee %}
+        <li>Employee details</li>
+        <ul>
+            <li>Id-{{i.id}}</li>
+            <li>Name-{{i.name}}</li>
+            <li>Email-{{i.email}}</li>
+            <li>Phone-{{i.phone}}</li>
+            <li>Designation-{{i.designation}}</li>
+            <li>Salary-{{i.salary}}</li>
+            <li>Image-<img src="{{i.image.url}}" height="70px" width="100px"></li>
+        </ul>
+        {% endfor %}
+    </ol>
+
+</div>
+{% endblock %}
+
+
